@@ -135,3 +135,4 @@ date,indicator,actual,target,unit,source_url,fetched_at_utc
 2026-12-01,Gas Production,6873,5496,MMSCFD,https://www.esdm.go.id/en,2026-12-02T23:43:08+00:00
 2026-12-02,Gas Production,6822,5456,MMSCFD,https://www.esdm.go.id/en,2026-12-04T02:46:56+00:00
 2026-12-03,Gas Production,0,0,MMSCFD,https://www.esdm.go.id/en,2026-12-05T10:03:39+00:00
+2026-12-04,Gas Production,6788,5456,MMSCFD,https://www.esdm.go.id/en,2026-12-06T09:47:19+00:00
